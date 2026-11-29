@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:301522,100:e879a8&height=190&section=header&text=Sthefany%20de%20Carvalho%20Pereira&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20Student&descAlignY=60&descSize=16" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:301522,100:e879a8&height=190&section=header&text=Sthefany%20Pereira&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20Student&descAlignY=60&descSize=16" />
 
 <br/>
 
