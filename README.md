@@ -180,8 +180,6 @@ Mais um espaço para projetos que farão parte da minha jornada.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:301522,100:0d0d0d&height=110&section=footer" />
 
-**Obrigada pela visita! **
-
 
 <img src="https://komarev.com/ghpvc/?username=SEU_USUARIO&label=Profile%20Views&color=e879a8&style=flat" />
 
