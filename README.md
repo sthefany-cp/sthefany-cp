@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=E879A8&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+seja+bem-vindo(a)!+%E2%9C%A8;Estudante+de+Engenharia+de+Software;Transformando+ideias+em+solu%C3%A7%C3%B5es;Sempre+aprendendo+e+evoluindo." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=E879A8&center=true&vCenter=true&width=600&lines=Estudante+de+Engenharia+de+Software" alt="Typing SVG" />
 
 <br/><br/>
 
