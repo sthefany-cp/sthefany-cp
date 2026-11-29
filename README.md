@@ -40,7 +40,7 @@ Tecnologias e ferramentas com as quais estudo e trabalho:
 
 ### Linguagens
 
-<img src="https://skillicons.dev/icons?i=java,js,ts,python,php" />
+<img src="https://skillicons.dev/icons?i=java,js,ts,python" />
 
 ### Front-end
 
