@@ -20,7 +20,7 @@
 
 ---
 
-## ♡ Sobre mim
+##  Sobre mim
 
 Olá! Sou **Sthefany de Carvalho Pereira**, estudante do segundo ano de **Engenharia de Software**.
 
@@ -32,7 +32,7 @@ Atualmente, sigo construindo minha jornada na programação, sempre com curiosid
 
 ---
 
-## ♡ Tecnologias
+##  Tecnologias
 
 Tecnologias e ferramentas com as quais estudo e trabalho:
 
@@ -58,7 +58,7 @@ Tecnologias e ferramentas com as quais estudo e trabalho:
 
 ---
 
-## ♡ Projetos em destaque
+##  Projetos em destaque
 
 <div align="center">
 
@@ -66,7 +66,7 @@ Tecnologias e ferramentas com as quais estudo e trabalho:
 <tr>
 <td width="50%" align="center">
 
-### ✧ Projeto 01
+###  Projeto 01
 
 **Em breve**
 
@@ -77,7 +77,7 @@ Espaço reservado para apresentar um projeto desenvolvido por mim.
 </td>
 <td width="50%" align="center">
 
-### ✧ Projeto 02
+###  Projeto 02
 
 **Em breve**
 
@@ -90,7 +90,7 @@ Espaço reservado para compartilhar outra solução ou aplicação.
 <tr>
 <td width="50%" align="center">
 
-### ✧ Projeto 03
+###  Projeto 03
 
 **Em breve**
 
@@ -101,7 +101,7 @@ Novas ideias, aprendizados e experiências em desenvolvimento.
 </td>
 <td width="50%" align="center">
 
-### ✧ Projeto 04
+###  Projeto 04
 
 **Em breve**
 
@@ -117,7 +117,7 @@ Mais um espaço para projetos que farão parte da minha jornada.
 
 ---
 
-## ♡ GitHub Statistics
+##  GitHub Statistics
 
 <div align="center">
 
@@ -133,7 +133,7 @@ Mais um espaço para projetos que farão parte da minha jornada.
 
 ---
 
-## ♡ Atividade no GitHub
+##  Atividade no GitHub
 
 <div align="center">
 
@@ -143,7 +143,7 @@ Mais um espaço para projetos que farão parte da minha jornada.
 
 ---
 
-## ♡ GitHub Trophies
+##  GitHub Trophies
 
 <div align="center">
 
@@ -153,7 +153,7 @@ Mais um espaço para projetos que farão parte da minha jornada.
 
 ---
 
-## ♡ Contribution Snake
+##  Contribution Snake
 
 <div align="center">
 
@@ -163,7 +163,7 @@ Mais um espaço para projetos que farão parte da minha jornada.
 
 ---
 
-## ♡ Vamos nos conectar?
+##  Vamos nos conectar?
 
 <div align="center">
 
@@ -180,9 +180,8 @@ Mais um espaço para projetos que farão parte da minha jornada.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:301522,100:0d0d0d&height=110&section=footer" />
 
-**Obrigada pela visita! ♡**
+**Obrigada pela visita! **
 
-*Construindo meu futuro, uma linha de código por vez.*
 
 <img src="https://komarev.com/ghpvc/?username=SEU_USUARIO&label=Profile%20Views&color=e879a8&style=flat" />
 
